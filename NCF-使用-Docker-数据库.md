@@ -4,61 +4,10 @@
 
 > 安装 Docker 教程请参考官方站点：https://www.docker.com/
 
-## PostgreSQL
-
-第一步（可选）：创建目录“/Volumes/Develop & Data/data/postgresql”
-
-第二步：安装 PostgreSQL（15.3 也可以改为 lastest，使用最新版本）：
-
-```
-docker pull postgres:15.3
-```
-
-查看确认成功安装镜像：
-
-```
-docker images
-```
-
-启动镜像：
-
-```
-docker run --name postgres \
-    --restart=always \
-    -e POSTGRES_PASSWORD=RootPwd4@NeuCharFramework \
-    -p 5432:5432 \
-    -v "/Volumes/Develop & Data/data/postgresql":/var/lib/postgresql/data \
-    -d postgres:15.3 
-```
-
-
-## PostgreSQL
-
-第一步（可选）：创建目录“/Volumes/Develop & Data/data/mysql”
-
-第二步：安装 Mysql
-
-```
-docker pull mysql:latest
-```
-
-查看确认成功安装镜像：
-
-```
-docker images
-```
-
-启动镜像：
-```
-docker run -itd --name MySQLDocker \
-    -p 3306:3306 \
-    -e MYSQL_ROOT_PASSWORD=RootPwd4@NeuCharFramework \
-    -v "/Volumes/Develop & Data/data/msql":/var/lib/postgresql/data \
-    -d mysql
-```
-
-
 ## MS SQLServer
+
+<details>
+<summary>展开</summary>
 
 第一步（可选）：创建目录“/Volumes/Develop & Data/data/mssql”
 
@@ -84,5 +33,66 @@ docker run --name MySQLServerLinkFiles \
     -v "/Volumes/Develop & Data/data/msql":/var/lib/postgresql/data \
     -d mcr.microsoft.com/azure-sql-edge
 ```
+</details>
 
+## PostgreSQL
+
+<details>
+<summary>展开</summary>
+
+第一步（可选）：创建目录“/Volumes/Develop & Data/data/postgresql”
+
+第二步：安装 PostgreSQL（15.3 也可以改为 lastest，使用最新版本）：
+
+```
+docker pull postgres:15.3
+```
+
+查看确认成功安装镜像：
+
+```
+docker images
+```
+
+启动镜像：
+
+```
+docker run --name postgres \
+    --restart=always \
+    -e POSTGRES_PASSWORD=RootPwd4@NeuCharFramework \
+    -p 5432:5432 \
+    -v "/Volumes/Develop & Data/data/postgresql":/var/lib/postgresql/data \
+    -d postgres:15.3 
+```
+</details>
+
+
+## MySQL
+
+<details>
+<summary>展开</summary>
+
+第一步（可选）：创建目录“/Volumes/Develop & Data/data/mysql”
+
+第二步：安装 Mysql
+
+```
+docker pull mysql:latest
+```
+
+查看确认成功安装镜像：
+
+```
+docker images
+```
+
+启动镜像：
+```
+docker run -itd --name MySQLDocker \
+    -p 3306:3306 \
+    -e MYSQL_ROOT_PASSWORD=RootPwd4@NeuCharFramework \
+    -v "/Volumes/Develop & Data/data/msql":/var/lib/postgresql/data \
+    -d mysql
+```
+</details>
 
