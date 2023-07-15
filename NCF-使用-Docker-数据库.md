@@ -2,6 +2,8 @@
 
 > 注意：请根据实际情况使用（或修改）映射目录，默认密码为 `RootPwd4@NeuCharFramework`，请与 https://github.com/NeuCharFramework/NCF 模板中 SenparcConfig.config 项目配置同步。
 
+> 安装 Docker 教程请参考官方站点：https://www.docker.com/
+
 ## PostgreSQL
 
 第一步（可选）：创建目录“/Volumes/Develop & Data/data/postgresql”
