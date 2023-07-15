@@ -30,7 +30,7 @@ docker run --name MySQLServerLinkFiles \
     -e 'ACCEPT_EULA=Y' \
     -e 'SA_PASSWORD=RootPwd4@NeuCharFramework' \
     -p 1433:1433 \
-    -v "/Volumes/Develop & Data/data/msql":/var/lib/postgresql/data \
+    -v "/Volumes/Develop & Data/data/mssql":/var/lib/mssql/data \
     -d mcr.microsoft.com/azure-sql-edge
 ```
 </details>
@@ -91,7 +91,7 @@ docker images
 docker run -itd --name MySQLDocker \
     -p 3306:3306 \
     -e MYSQL_ROOT_PASSWORD=RootPwd4@NeuCharFramework \
-    -v "/Volumes/Develop & Data/data/msql":/var/lib/postgresql/data \
+    -v "/Volumes/Develop & Data/data/mysql":/var/lib/mysql/data \
     -d mysql
 ```
 </details>
