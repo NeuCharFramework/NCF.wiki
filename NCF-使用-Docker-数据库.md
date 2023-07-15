@@ -1,8 +1,9 @@
 # NCF 使用 Docker 数据库
 
-> 注意：请根据实际情况使用（或修改）映射目录，默认密码为 `RootPwd4@NeuCharFramework`，请与 https://github.com/NeuCharFramework/NCF 模板中 SenparcConfig.config 项目配置同步。
-
-> 安装 Docker 教程请参考官方站点：https://www.docker.com/
+> 注意：<br>
+> 1. 请根据实际情况使用（或修改）映射目录，默认密码为 `RootPwd4@NeuCharFramework`，请与 https://github.com/NeuCharFramework/NCF 模板中 SenparcConfig.config 项目配置同步。<br>
+> 2. 创建挂载目录是可选的，如果不需要挂载，对应命令中的 `-v` 请删除。<br>
+> 3. 安装 Docker 教程请参考官方站点：https://www.docker.com/
 
 ## MS SQLServer
 
