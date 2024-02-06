@@ -2,6 +2,8 @@
 
 NCF 模板已经默认集成了 Senparc.Xncf.PromptRange 的模块，只需直接运行即可使用。
 
+> 更多详细开发指引请见 [NCF Docs](https://www.ncf.pub/docs)
+
 ## 使用步骤
 
 ### 第一步：下载并运行项目
