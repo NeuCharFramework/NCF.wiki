@@ -26,13 +26,18 @@ NCF 模板已经默认集成了 Senparc.Xncf.PromptRange 的模块，只需直�
 
 凭借 NCF 优秀的数据库基础模块和 .NET 超强性能，通常安装程序只需 1-2 秒即可完成。
 
-<img width="576" alt="image" src="https://github.com/NeuCharFramework/NCF/assets/2281927/d47c41b2-45da-4ce4-a09a-f7054ad7e6c2">
+<img width="581" alt="image" src="https://github.com/NeuCharFramework/NCF/assets/2281927/544bb7b3-d328-4b0b-9df4-c679ad0141f5">
 
 完成后即可点击【登录管理员后台】连接进行登录：
 
+<img width="951" alt="image" src="https://github.com/NeuCharFramework/NCF/assets/2281927/03d328d7-6e58-4260-868d-37f58e624665">
+
+登录成功后即可进入首页：
+
+<img width="1527" alt="image" src="https://github.com/NeuCharFramework/NCF/assets/2281927/d656f6fa-b3f3-4b40-98ff-0b98ca0846f5">
 
 
-提示：系统默认已经使用 SQLite 数据库，无需依赖外部数据库资源，如您需要使用其他数据，请到 Program.cs 中替换对应数据库即可，代码中附有明确注释：
+提示：系统默认已经使用 SQLite 数据库，因此默认状况下常规开发环境无需依赖外部数据库资源，如您需要使用其他数据（特别是面向生产环境的测试），请到 Program.cs 中替换对应数据库即可，代码中附有明确注释：
 
 ``` C#
 //添加（注册） NCF 服务（必须）
@@ -51,3 +56,4 @@ builder.AddNcf<SqliteMemoryDatabaseConfiguration>();
  *  
  */
 ```
+同时修改 ~/App_Data/Database/SenparcConfig.config 下对应数据库类型节点的 `<ConnectionStringFull>` 连接字符串信息。
