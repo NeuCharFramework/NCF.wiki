@@ -39,7 +39,7 @@ NCF 模板已经默认集成了 Senparc.Xncf.PromptRange 的模块，只需直�
 <img width="1527" alt="image" src="https://github.com/NeuCharFramework/NCF/assets/2281927/d656f6fa-b3f3-4b40-98ff-0b98ca0846f5">
 
 
-提示：系统默认已经使用 SQLite 数据库，因此默认状况下常规开发环境无需依赖外部数据库资源，如您需要使用其他数据（特别是面向生产环境的测试），请到 Program.cs 中替换对应数据库即可，代码中附有明确注释：
+提示：系统默认已经使用 SQLite 数据库，因此默认状况下常规开发环境无需依赖外部数据库资源，如您需要使用其他数据（特别是面向生产环境的测试），请到 Program.cs 中替换 `builder.AddNcf<T>()` 方法中的泛型 `T` 为其他数据库类型，代码中附有明确注释：
 
 ``` C#
 //添加（注册） NCF 服务（必须）
