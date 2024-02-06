@@ -64,7 +64,7 @@ NCF 模板已经默认集成了 Senparc.Xncf.PromptRange 的模块，只需直�
 
 <img width="957" alt="image" src="https://github.com/NeuCharFramework/NCF/assets/2281927/0716671d-d169-45ab-84aa-f0def642aed8">
 
-#### 高级用法：采用参数设置：
+#### 高级用法：使用参数设置
 
 <img width="928" alt="image" src="https://github.com/NeuCharFramework/NCF/assets/2281927/08b5f181-6214-4ac8-8b60-7ff6e499796b">
 
