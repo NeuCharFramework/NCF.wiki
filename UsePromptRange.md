@@ -180,7 +180,7 @@ var promptResult = await promptItemService.GetWithVersionAsync(promptRangeCode, 
 var prompt = promptResult.PromptItem.Content; // 获得 Prompt
 ```
 > <strong>高级用法：</strong><br/>
-> 除了从上述完整的 `PromptRangeCode'  获得精准的 Prompt 以外，您还可以从某个靶道中获取当前最佳 Prompt，只需要提供 `"2024.02.06.1-T3"` 字符串即可。<br />
-> 同理，使用  `"2024.02.06.1"`  作为 `PromptRangeCode'  进行搜索，可以获得整个靶场中的最佳结果。<br />
+> 除了从上述完整的 `PromptRangeCode`  获得精准的 Prompt 以外，您还可以从某个靶道中获取当前最佳 Prompt，只需要提供 `"2024.02.06.1-T3"` 字符串即可。<br />
+> 同理，使用  `"2024.02.06.1"`  作为 `PromptRangeCode`  进行搜索，可以获得整个靶场中的最佳结果。<br />
 > 通过设置 `isAvg` 参数为 `true` 或 `false`，可以要求系统返回在搜索范围内平均分的最高的 Prompt，或最高分最高的 Prompt（精准搜索只会返回精准记录，因此无效）。
 
